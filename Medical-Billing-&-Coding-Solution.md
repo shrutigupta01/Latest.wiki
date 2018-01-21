@@ -1,3 +1,5 @@
+**Medical Billing & Coding Solution: get perfect disbursal mechanism for compensation**
+
 Accuracy is really important when an organization ask the outsourcing department for medical billing process. Even meeting deadline is another important factor associated with outsourced medical billing as well as medical coding centre. You must trust the organization where you have the task of medical billing and medical coding. If you are satisfied with their service and profile, you can easily adopt them as outsourced agencies. An organization dealing with health care and patient hospitality has a lot of monetary obligations with the vendors, doctors, staff members etc. Medical billing solution is an important aspect to every organization dealing with health, patient and doctor.
 
 **Personalized service to medical practitioner**
